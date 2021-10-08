@@ -1,0 +1,1 @@
+![entities_fetch_flow](https://github.com/AvaPL/Ravelry-data-analysis/blob/main/wiki/images/entities_fetch_flow.png)
