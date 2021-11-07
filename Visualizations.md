@@ -13,3 +13,4 @@
 - [ ] Topowe patterny pod względem favorites z małą liczbą zdjęć (<=2) i topowe patterny z dużą liczbą zdjęć (>2) - we wnioskach czy liczba zdjęć wpływa na popularność
 - [ ] Topowi autorzy (po pattern_author.favorites_count) bez social media (user_sites)
 - [ ] Liczba patternów dla kobiet vs dla mężczyzn
+- [x] Najpopularniejsze atrybuty - https://github.com/AvaPL/Ravelry-data-analysis/blob/visualizations/most_popular_attributes.ndjson
