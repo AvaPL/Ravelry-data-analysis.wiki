@@ -1,0 +1,15 @@
+- [ ] Zależność popularności (favorites) od ceny (free or paid)
+- [ ] Zależność favorites od ceny 
+- [ ] Ile patternów dla danej grubości (yarn_weight.name)
+- [ ] Zależność popularności patternu od popularności autora
+- [ ] Zależność popularności od liczby zdjęć
+- [ ] Grubość włóczki/liczba patternów od kategorii (musiałby być dobry regex)
+- [ ] Popularność w zależności od liczby rozmiarów
+- [ ] Ile włóczek można prać w pralce (machine-washable) 
+- [ ] Ile włóczek jest odzwierzęce
+- [ ] Ile patternów albo włóczek na rodzaj włókna 
+- [ ] Suma yardów wszystkich włóczek i porównać np. z odległością do księżyca czy coś XD
+- [ ] Ile yardów na 50g w każdej kategorii grubości
+- [ ] Topowe patterny pod względem favorites z małą liczbą zdjęć (<=2) i topowe patterny z dużą liczbą zdjęć (>2) - we wnioskach czy liczba zdjęć wpływa na popularność
+- [ ] Topowi autorzy (po pattern_author.favorites_count) bez social media (user_sites)
+- [ ] Liczba patternów dla kobiet vs dla mężczyzn
