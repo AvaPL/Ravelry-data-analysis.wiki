@@ -4,7 +4,7 @@
 - [x] Zależność popularności patternu od popularności autora - https://github.com/AvaPL/Ravelry-data-analysis/blob/visualizations/pattern_popularity_by_author_popularity.ndjson
 - [ ] Zależność popularności od liczby zdjęć
 - [ ] Grubość włóczki/liczba patternów od kategorii (musiałby być dobry regex)
-- [ ] Popularność w zależności od liczby rozmiarów
+- [ ] Popularność w zależności od liczby rozmiarów (raczej się nie da, bo available_sizes to zwykły string)
 - [ ] Ile włóczek można prać w pralce (machine-washable) 
 - [ ] Ile włóczek jest odzwierzęce
 - [ ] Ile patternów albo włóczek na rodzaj włókna (chyba można odpuścić, bo podobne do następnego)
