@@ -7,7 +7,8 @@
 - [ ] Popularność w zależności od liczby rozmiarów
 - [ ] Ile włóczek można prać w pralce (machine-washable) 
 - [ ] Ile włóczek jest odzwierzęce
-- [ ] Ile patternów albo włóczek na rodzaj włókna 
+- [ ] Ile patternów albo włóczek na rodzaj włókna (chyba można odpuścić, bo podobne do następnego)
+- [X] Najczęściej występujące rodzaje włókna
 - [ ] Suma yardów wszystkich włóczek i porównać np. z odległością do księżyca czy coś XD
 - [ ] Ile yardów na 50g w każdej kategorii grubości
 - [ ] Topowe patterny pod względem favorites z małą liczbą zdjęć (<=2) i topowe patterny z dużą liczbą zdjęć (>2) - we wnioskach czy liczba zdjęć wpływa na popularność
