@@ -1,7 +1,7 @@
 - [ ] Zależność popularności (favorites) od ceny (free or paid)
 - [ ] Zależność favorites od ceny 
 - [x] Ile patternów dla danej grubości (yarn_weight.name) - https://github.com/AvaPL/Ravelry-data-analysis/blob/visualizations/patterns_count_by_gauge.ndjson
-- [ ] Zależność popularności patternu od popularności autora
+- [x] Zależność popularności patternu od popularności autora - https://github.com/AvaPL/Ravelry-data-analysis/blob/visualizations/pattern_popularity_by_author_popularity.ndjson
 - [ ] Zależność popularności od liczby zdjęć
 - [ ] Grubość włóczki/liczba patternów od kategorii (musiałby być dobry regex)
 - [ ] Popularność w zależności od liczby rozmiarów
