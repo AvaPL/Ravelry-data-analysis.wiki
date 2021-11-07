@@ -13,5 +13,5 @@
 - [ ] Ile yardów na 50g w każdej kategorii grubości
 - [ ] Topowe patterny pod względem favorites z małą liczbą zdjęć (<=2) i topowe patterny z dużą liczbą zdjęć (>2) - we wnioskach czy liczba zdjęć wpływa na popularność
 - [ ] Topowi autorzy (po pattern_author.favorites_count) bez social media (user_sites)
-- [ ] Liczba patternów dla kobiet vs dla mężczyzn
+- [x] Liczba patternów dla kobiet vs dla mężczyzn - https://github.com/AvaPL/Ravelry-data-analysis/blob/visualizations/patterns_male_female.ndjson
 - [x] Najpopularniejsze atrybuty - https://github.com/AvaPL/Ravelry-data-analysis/blob/visualizations/most_popular_attributes.ndjson
