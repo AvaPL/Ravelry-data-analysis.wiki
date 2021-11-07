@@ -8,8 +8,8 @@
 - [ ] Ile włóczek można prać w pralce (machine-washable) 
 - [ ] Ile włóczek jest odzwierzęce
 - [ ] Ile patternów albo włóczek na rodzaj włókna (chyba można odpuścić, bo podobne do następnego)
-- [X] Najczęściej występujące rodzaje włókna
-- [ ] Suma yardów wszystkich włóczek i porównać np. z odległością do księżyca czy coś XD
+- [X] Najczęściej występujące rodzaje włókna - https://github.com/AvaPL/Ravelry-data-analysis/blob/visualizations/most_common_fibers.ndjson
+- [X] Suma yardów wszystkich włóczek i porównać np. z odległością do księżyca czy coś XD - https://github.com/AvaPL/Ravelry-data-analysis/blob/visualizations/sum_of_yardage.ndjson
 - [ ] Ile yardów na 50g w każdej kategorii grubości
 - [ ] Topowe patterny pod względem favorites z małą liczbą zdjęć (<=2) i topowe patterny z dużą liczbą zdjęć (>2) - we wnioskach czy liczba zdjęć wpływa na popularność
 - [ ] Topowi autorzy (po pattern_author.favorites_count) bez social media (user_sites)
