@@ -3,7 +3,7 @@
 - [x] Ile patternów dla danej grubości (yarn_weight.name) - https://github.com/AvaPL/Ravelry-data-analysis/blob/visualizations/patterns_count_by_gauge.ndjson
 - [x] Zależność popularności patternu od popularności autora - https://github.com/AvaPL/Ravelry-data-analysis/blob/visualizations/pattern_popularity_by_author_popularity.ndjson
 - [X] Zależność popularności od liczby zdjęć - https://github.com/AvaPL/Ravelry-data-analysis/blob/visualizations/average_favorites_count_by_number_of_photos.ndjson
-- [ ] Grubość włóczki/liczba patternów od kategorii (musiałby być dobry regex)
+- [ ] Liczba patternów od kategorii dla topowych kategorii
 - [X] Ile włóczek można prać w pralce (machine-washable) - https://github.com/AvaPL/Ravelry-data-analysis/blob/visualizations/machine_washable_non_washable.ndjson
 - [X] Ile włóczek jest odzwierzęce - https://github.com/AvaPL/Ravelry-data-analysis/blob/visualizations/animal_or_plant_yarn.ndjson
 - [X] Najczęściej występujące rodzaje włókna - https://github.com/AvaPL/Ravelry-data-analysis/blob/visualizations/most_common_fibers.ndjson
@@ -13,3 +13,4 @@
 - [x] Topowe patterny autorów (po favorites_count) którzy nie mają social media (user_sites) - https://github.com/AvaPL/Ravelry-data-analysis/blob/visualizations/top_patterns_by_favorites.ndjson
 - [x] Liczba patternów dla kobiet vs dla mężczyzn - https://github.com/AvaPL/Ravelry-data-analysis/blob/visualizations/patterns_male_female.ndjson
 - [x] Najpopularniejsze atrybuty - https://github.com/AvaPL/Ravelry-data-analysis/blob/visualizations/most_popular_attributes.ndjson
+- [ ] Sklepy na mapie (po długości i szerokości geograficznej)
