@@ -7,7 +7,6 @@
 - [ ] Popularność w zależności od liczby rozmiarów (raczej się nie da, bo available_sizes to zwykły string)
 - [ ] Ile włóczek można prać w pralce (machine-washable) 
 - [ ] Ile włóczek jest odzwierzęce
-- [ ] Ile patternów albo włóczek na rodzaj włókna (chyba można odpuścić, bo podobne do następnego)
 - [X] Najczęściej występujące rodzaje włókna - https://github.com/AvaPL/Ravelry-data-analysis/blob/visualizations/most_common_fibers.ndjson
 - [X] Suma yardów wszystkich włóczek i porównać np. z odległością do księżyca czy coś XD - https://github.com/AvaPL/Ravelry-data-analysis/blob/visualizations/sum_of_yardage.ndjson
 - [ ] Ile yardów na 50g w każdej kategorii grubości
