@@ -9,7 +9,7 @@
 - [X] Ile włóczek jest odzwierzęce - https://github.com/AvaPL/Ravelry-data-analysis/blob/visualizations/animal_or_plant_yarn.ndjson
 - [X] Najczęściej występujące rodzaje włókna - https://github.com/AvaPL/Ravelry-data-analysis/blob/visualizations/most_common_fibers.ndjson
 - [X] Suma yardów wszystkich włóczek i porównać np. z odległością do księżyca czy coś XD - https://github.com/AvaPL/Ravelry-data-analysis/blob/visualizations/sum_of_yardage.ndjson
-- [ ] Ile yardów na 50g w każdej kategorii grubości
+- [x] Przedziały grubości drutów dla kategorii grubości włóczki - https://github.com/AvaPL/Ravelry-data-analysis/blob/visualizations/needle_sizes_by_yarn_weight.ndjson
 - [ ] Topowe patterny pod względem favorites z małą liczbą zdjęć (<=2) i topowe patterny z dużą liczbą zdjęć (>2) - we wnioskach czy liczba zdjęć wpływa na popularność
 - [ ] Topowi autorzy (po pattern_author.favorites_count) bez social media (user_sites)
 - [x] Liczba patternów dla kobiet vs dla mężczyzn - https://github.com/AvaPL/Ravelry-data-analysis/blob/visualizations/patterns_male_female.ndjson
