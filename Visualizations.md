@@ -2,7 +2,7 @@
 - [X] Liczba patternów od ceny - https://github.com/AvaPL/Ravelry-data-analysis/blob/visualizations/patterns_count_by_price.ndjson
 - [x] Ile patternów dla danej grubości (yarn_weight.name) - https://github.com/AvaPL/Ravelry-data-analysis/blob/visualizations/patterns_count_by_gauge.ndjson
 - [x] Zależność popularności patternu od popularności autora - https://github.com/AvaPL/Ravelry-data-analysis/blob/visualizations/pattern_popularity_by_author_popularity.ndjson
-- [ ] Zależność popularności od liczby zdjęć
+- [X] Zależność popularności od liczby zdjęć - https://github.com/AvaPL/Ravelry-data-analysis/blob/visualizations/average_favorites_count_by_number_of_photos.ndjson
 - [ ] Grubość włóczki/liczba patternów od kategorii (musiałby być dobry regex)
 - [ ] Popularność w zależności od liczby rozmiarów (raczej się nie da, bo available_sizes to zwykły string)
 - [X] Ile włóczek można prać w pralce (machine-washable) - https://github.com/AvaPL/Ravelry-data-analysis/blob/visualizations/machine_washable_non_washable.ndjson
