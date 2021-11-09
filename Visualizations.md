@@ -1,12 +1,12 @@
-- [x] Zależność popularności (favorites) od ceny (free or paid)
+- [x] Zależność popularności (favorites) od ceny (free or paid) - https://github.com/AvaPL/Ravelry-data-analysis/blob/visualizations/fav_count_by_free_or_paid.ndjson
 - [X] Liczba patternów od ceny - https://github.com/AvaPL/Ravelry-data-analysis/blob/visualizations/patterns_count_by_price.ndjson
 - [x] Ile patternów dla danej grubości (yarn_weight.name) - https://github.com/AvaPL/Ravelry-data-analysis/blob/visualizations/patterns_count_by_gauge.ndjson
 - [x] Zależność popularności patternu od popularności autora - https://github.com/AvaPL/Ravelry-data-analysis/blob/visualizations/pattern_popularity_by_author_popularity.ndjson
 - [ ] Zależność popularności od liczby zdjęć
 - [ ] Grubość włóczki/liczba patternów od kategorii (musiałby być dobry regex)
 - [ ] Popularność w zależności od liczby rozmiarów (raczej się nie da, bo available_sizes to zwykły string)
-- [ ] Ile włóczek można prać w pralce (machine-washable) 
-- [ ] Ile włóczek jest odzwierzęce
+- [X] Ile włóczek można prać w pralce (machine-washable) - https://github.com/AvaPL/Ravelry-data-analysis/blob/visualizations/machine_washable_non_washable.ndjson
+- [X] Ile włóczek jest odzwierzęce - https://github.com/AvaPL/Ravelry-data-analysis/blob/visualizations/animal_or_plant_yarn.ndjson
 - [X] Najczęściej występujące rodzaje włókna - https://github.com/AvaPL/Ravelry-data-analysis/blob/visualizations/most_common_fibers.ndjson
 - [X] Suma yardów wszystkich włóczek i porównać np. z odległością do księżyca czy coś XD - https://github.com/AvaPL/Ravelry-data-analysis/blob/visualizations/sum_of_yardage.ndjson
 - [ ] Ile yardów na 50g w każdej kategorii grubości
