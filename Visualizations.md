@@ -11,6 +11,6 @@
 - [X] Suma yardów wszystkich włóczek i porównać np. z odległością do księżyca czy coś XD - https://github.com/AvaPL/Ravelry-data-analysis/blob/visualizations/sum_of_yardage.ndjson
 - [x] Przedziały grubości drutów dla kategorii grubości włóczki - https://github.com/AvaPL/Ravelry-data-analysis/blob/visualizations/needle_sizes_by_yarn_weight.ndjson
 - [ ] Topowe patterny pod względem favorites z małą liczbą zdjęć (<=2) i topowe patterny z dużą liczbą zdjęć (>2) - we wnioskach czy liczba zdjęć wpływa na popularność
-- [ ] Topowi autorzy (po pattern_author.favorites_count) bez social media (user_sites)
+- [ ] Topowe patterny autorów (po favorites_count) którzy nie mają social media (user_sites) - https://github.com/AvaPL/Ravelry-data-analysis/blob/visualizations/top_patterns_by_favorites.ndjson
 - [x] Liczba patternów dla kobiet vs dla mężczyzn - https://github.com/AvaPL/Ravelry-data-analysis/blob/visualizations/patterns_male_female.ndjson
 - [x] Najpopularniejsze atrybuty - https://github.com/AvaPL/Ravelry-data-analysis/blob/visualizations/most_popular_attributes.ndjson
