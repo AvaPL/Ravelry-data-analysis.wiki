@@ -3,7 +3,7 @@
 - [x] Ile patternów dla danej grubości (yarn_weight.name) - https://github.com/AvaPL/Ravelry-data-analysis/blob/visualizations/patterns_count_by_gauge.ndjson
 - [x] Zależność popularności patternu od popularności autora - https://github.com/AvaPL/Ravelry-data-analysis/blob/visualizations/pattern_popularity_by_author_popularity.ndjson
 - [X] Zależność popularności od liczby zdjęć - https://github.com/AvaPL/Ravelry-data-analysis/blob/visualizations/average_favorites_count_by_number_of_photos.ndjson
-- [ ] Liczba patternów od kategorii dla topowych kategorii
+- [x] Liczba patternów od kategorii dla topowych kategorii - https://github.com/AvaPL/Ravelry-data-analysis/blob/visualizations/count_of_patterns_by_top_categories.ndjson
 - [X] Ile włóczek można prać w pralce (machine-washable) - https://github.com/AvaPL/Ravelry-data-analysis/blob/visualizations/machine_washable_non_washable.ndjson
 - [X] Ile włóczek jest odzwierzęce - https://github.com/AvaPL/Ravelry-data-analysis/blob/visualizations/animal_or_plant_yarn.ndjson
 - [X] Najczęściej występujące rodzaje włókna - https://github.com/AvaPL/Ravelry-data-analysis/blob/visualizations/most_common_fibers.ndjson
