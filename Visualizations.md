@@ -13,4 +13,4 @@
 - [x] Topowe patterny autorów (po favorites_count) którzy nie mają social media (user_sites) - https://github.com/AvaPL/Ravelry-data-analysis/blob/visualizations/top_patterns_by_favorites.ndjson
 - [x] Liczba patternów dla kobiet vs dla mężczyzn - https://github.com/AvaPL/Ravelry-data-analysis/blob/visualizations/patterns_male_female.ndjson
 - [x] Najpopularniejsze atrybuty - https://github.com/AvaPL/Ravelry-data-analysis/blob/visualizations/most_popular_attributes.ndjson
-- [ ] Sklepy na mapie (po długości i szerokości geograficznej)
+- [x] Sklepy na mapie (po długości i szerokości geograficznej)
